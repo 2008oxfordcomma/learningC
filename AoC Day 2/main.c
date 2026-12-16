@@ -46,7 +46,7 @@ int main(void) {
         break;
       }
       
-      // increase the distnace count since we're moving to the next waypoint
+      // increase the distance count since we're moving to the next waypoint
       currentDistance++;
     }
   }
